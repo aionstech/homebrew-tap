@@ -1,28 +1,28 @@
 class Triedit < Formula
   desc "Office suite for Word documents, PDFs, Excel spreadsheets and PowerPoint slides"
   homepage "https://github.com/aionstech/homebrew-tap"
-  version "1.3.17"
+  version "1.3.18"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.17/triedit-1.3.17-osx-arm64.tar.gz"
-      sha256 "fa4c8e05ad2ef338c0d3404b7a84a72d387ba005e1b493783ce8bf4d707196fe"
+      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.18/triedit-1.3.18-osx-arm64.tar.gz"
+      sha256 "9aa28cbba92a3381f9e29fd079ec24622283ce3892c6ade05e015180a4c2b94b"
     end
     on_intel do
-      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.17/triedit-1.3.17-osx-x64.tar.gz"
-      sha256 "0bfdad26d6d0128e6f5af0624e676515e5a0e8b92510cf97eb19bc231d496eee"
+      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.18/triedit-1.3.18-osx-x64.tar.gz"
+      sha256 "10d366e2e39e70f43edcc3032db889c33ea8de0d82db7b1572dabe96ac4f025a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.17/triedit-1.3.17-linux-arm64.tar.gz"
-      sha256 "38ae04fc9889807186463320e53c17c67c004793bc22c0d6dbd21e6bfff73463"
+      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.18/triedit-1.3.18-linux-arm64.tar.gz"
+      sha256 "e2b7341208a204f01f0a6724744a9d547229f13f0de5f4efb32f0c6490cd4496"
     end
     on_intel do
-      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.17/triedit-1.3.17-linux-x64.tar.gz"
-      sha256 "676575c1c8d57abf5548325fb05c3f87bd5d73d1bd65daca324f5f5c48b3c026"
+      url "https://github.com/aionstech/homebrew-tap/releases/download/triedit-v1.3.18/triedit-1.3.18-linux-x64.tar.gz"
+      sha256 "14409faf825b2ae703d122ada8c44666c0a45f230301dcc5ea22beb0c812b83b"
     end
   end
 
