@@ -31,6 +31,20 @@ Update with `brew upgrade triedit`; remove with `brew uninstall triedit`.
 Works on macOS 12 or later (Apple silicon and Intel) and on Linux (x64 and arm64) with a graphical desktop (X11, or Wayland through XWayland).
 On Linux it needs the usual desktop libraries (fontconfig, X11) and ICU, which most distributions already have.
 
+### apt (Debian, Ubuntu, Linux Mint)
+
+On Linux, TriEdit is also in an apt repository, which installs it with the libraries it needs. Add it once:
+
+```sh
+sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://github.com/aionstech/homebrew-tap/releases/download/apt/aions-triedit.gpg | sudo tee /etc/apt/keyrings/aions-triedit.gpg > /dev/null
+echo "deb [signed-by=/etc/apt/keyrings/aions-triedit.gpg] https://github.com/aionstech/homebrew-tap/releases/download/apt ./" | sudo tee /etc/apt/sources.list.d/triedit.list
+sudo apt update
+```
+
+Then `sudo apt install triedit`; new versions come with `sudo apt upgrade`. The repository is signed with the AIONS
+TriEdit apt signing key, fingerprint `2ACE30BD68A1920288C6D0B2718F4D54437FA26F`.
+
 ### Dictate
 
 Dictate downloads a speech model (75 MB or larger, you choose) the first time you use it, after asking, and then works
@@ -50,6 +64,6 @@ developer certificate. It is not notarised by Apple.
 ## Releases
 
 Downloads for every version are on the [releases page](https://github.com/aionstech/homebrew-tap/releases). Current version:
-1.3.30.
+1.3.31.
 
 TriEdit is proprietary software by AIONS. This repository only hosts the Homebrew formula and the release downloads.
