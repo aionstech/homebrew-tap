@@ -10,23 +10,20 @@ It has a Word-style ribbon, Dictate (speech to text on your computer), a resume 
 tools such as QR codes, barcodes, word clouds and a unit converter, and light, dark and coloured looks with carved
 patterns behind the ribbon.
 
-Add this tap once:
+Install with one line in a terminal:
 
 ```sh
-brew tap aionstech/tap
+brew install aionstech/tap/triedit
 ```
 
-From then on TriEdit installs like any other Homebrew package:
-
-```sh
-brew install triedit
-```
-
-(Or both steps in one go: `brew install aionstech/tap/triedit`.)
+It adds this tap and installs TriEdit. Homebrew 6 and later only load formulae from other taps once you trust them,
+so Homebrew may show "Homebrew will trust and load this formula" and ask to proceed: press `y`. Only the TriEdit
+formula is trusted, not the rest of the tap. (A short `brew install triedit` after `brew tap aionstech/tap` is refused
+with "Refusing to load formula â€¦ from untrusted tap" until you trust it with `brew trust --formula aionstech/tap/triedit`.)
 
 Then start it with `triedit`, or open a file directly: `triedit report.docx`.
 
-Update with `brew upgrade triedit`; remove with `brew uninstall triedit`.
+Update with `brew upgrade aionstech/tap/triedit`; remove with `brew uninstall triedit`.
 
 Works on macOS 12 or later (Apple silicon and Intel) and on Linux (x64 and arm64) with a graphical desktop (X11, or Wayland through XWayland).
 On Linux it needs the usual desktop libraries (fontconfig, X11) and ICU, which most distributions already have.

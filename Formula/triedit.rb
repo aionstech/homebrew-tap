@@ -56,7 +56,7 @@ class Triedit < Formula
       or open a file directly:
         triedit report.docx
       Update later with:
-        brew upgrade triedit
+        brew upgrade aionstech/tap/triedit
 
       Privacy: on its first start TriEdit asks whether it may report the
       installation (operating system, version and processor type only).
