@@ -33,7 +33,14 @@ On Linux it needs the usual desktop libraries (fontconfig, X11) and ICU, which m
 
 ### apt (Debian, Ubuntu, Linux Mint)
 
-On Linux, TriEdit is also in an apt repository, which installs it with the libraries it needs. Add it once:
+On Linux, TriEdit is also in an apt repository, which installs it with the libraries it needs. One line in a terminal
+adds the repository and installs TriEdit (it asks for your password once):
+
+```sh
+wget -qO- https://github.com/aionstech/homebrew-tap/releases/download/apt/install.sh | sh
+```
+
+Or add the repository by hand:
 
 ```sh
 sudo install -d -m 0755 /etc/apt/keyrings
